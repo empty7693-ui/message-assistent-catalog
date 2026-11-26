@@ -134,3 +134,7 @@ For exact behavior and limitations, consult each product's official documentatio
 ## Disclaimer
 
 Product features, supported formats, compatibility, and prices can change. The official product pages are the source of truth for current specifications and purchase information. This catalog is an overview and does not replace product-specific documentation.
+
+## Product selection and alternatives
+
+Use the [product selection guide](PRODUCT_SELECTION.md) to compare the five applications, understand where each fits and review adjacent alternatives.
